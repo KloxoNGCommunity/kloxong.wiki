@@ -1,7 +1,7 @@
 Welcome to the kloxoNG-CP wiki!
 
 **TaskList**
-* make sure that kloxoNG can be installed
+*  ~~make sure that kloxoNG can be installed~~
 *  review RPM release
 *  compile all RPMs with the new name
 *  virtual env for testing
