@@ -1,4 +1,5 @@
 ![KloxoNG](https://kloxong.org/wp-content/uploads/2017/10/KloxoNG.jpg )
+img[alt=drawing] { width: 300px; }
 
 # KloxoNG
 
