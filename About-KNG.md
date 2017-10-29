@@ -1,4 +1,4 @@
-![KloxoNG](https://kloxong.org/wp-content/uploads/2017/10/cropped-KloxoNG.jpg)
+![KloxoNG](https://kloxong.org/wp-content/uploads/2017/10/KloxoNG.jpg )
 
 # KloxoNG
 
