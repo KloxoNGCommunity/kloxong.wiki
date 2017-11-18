@@ -235,4 +235,6 @@ Filters from /script/filter folder (/usr/local/lxlabs/kloxo/pscript/filter)
 * mysqldb-in-client
 * reseller-in-client
 
+see the [lxcenter wiki](https://web.archive.org/web/20150802003945/http://wiki.lxcenter.org:80/index.php/Kloxo_Script_dir_information) for more details
+
 
